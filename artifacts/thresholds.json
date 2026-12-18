@@ -1,0 +1,84 @@
+{
+  "cost_config": {
+    "chargeback_fee": 15.0,
+    "otp_catch_rate": 0.7,
+    "otp_friction_cost": 1.5,
+    "decline_margin_rate": 0.05,
+    "decline_fixed_cost": 10.0
+  },
+  "dl_ensemble_weights": {
+    "entity_mlp": 0.3821,
+    "resnet1d": 0.3686,
+    "ft_transformer": 0.1817,
+    "denoising_ae": 0.0677
+  },
+  "hybrid_ensemble_weights": {
+    "lightgbm_ref": 0.5991,
+    "entity_mlp": 0.1388,
+    "resnet1d": 0.1812,
+    "ft_transformer": 0.0476,
+    "denoising_ae": 0.0334
+  },
+  "best_flat_thr_hybrid_val": 0.05,
+  "best_flat_thr_dl_val": 0.07,
+  "dae_p95_legit": 1.3376,
+  "dae_p99_legit": 2.9148,
+  "policy_summary": {
+    "cost_config": {
+      "chargeback_fee": 15.0,
+      "otp_catch_rate": 0.7,
+      "otp_friction_cost": 1.5,
+      "decline_margin_rate": 0.05,
+      "decline_fixed_cost": 10.0
+    },
+    "approve_all_test_loss": 515853.5,
+    "best_flat_thr_hybrid_val": 0.05,
+    "best_flat_thr_dl_val": 0.07,
+    "dae_zero_day_p99_threshold": 2.9148,
+    "policies_test": {
+      "Approve All (No Model)": {
+        "total_loss": 515853.5,
+        "savings_pct": 0.0
+      },
+      "Flat Threshold (t=0.50, Hybrid)": {
+        "total_loss": 389531.97,
+        "savings_pct": 24.49,
+        "block_pct": 1.56,
+        "false_block_rate_pct": 0.338
+      },
+      "Val-Tuned Flat (t=0.05, Hybrid)": {
+        "total_loss": 286179.25,
+        "savings_pct": 44.52,
+        "block_pct": 8.31,
+        "false_block_rate_pct": 6.148
+      },
+      "3-Tier Amount-Aware (DL-Only Ensemble)": {
+        "total_loss": 171686.3,
+        "approve_pct": 77.66,
+        "otp_pct": 19.84,
+        "block_pct": 2.5,
+        "fraud_caught_or_otp_pct": 79.01,
+        "false_block_rate_pct": 1.016,
+        "savings_pct": 66.72
+      },
+      "3-Tier Amount-Aware (Hybrid Ensemble)": {
+        "total_loss": 168014.01,
+        "approve_pct": 79.32,
+        "otp_pct": 18.41,
+        "block_pct": 2.27,
+        "fraud_caught_or_otp_pct": 79.92,
+        "false_block_rate_pct": 0.83,
+        "savings_pct": 67.43
+      },
+      "3-Tier Hybrid + DAE P99 Escalation": {
+        "total_loss": 168889.41,
+        "approve_pct": 78.42,
+        "otp_pct": 19.3,
+        "block_pct": 2.27,
+        "fraud_caught_or_otp_pct": 80.21,
+        "false_block_rate_pct": 0.83,
+        "savings_pct": 67.26
+      }
+    }
+  }
+}

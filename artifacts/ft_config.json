@@ -1,0 +1,10 @@
+{
+  "arch": "FTTransformerV2",
+  "d_token": 32,
+  "n_heads": 4,
+  "n_layers": 3,
+  "d_ff": 96,
+  "dropout": 0.25,
+  "attn_dropout": 0.15,
+  "tok_dropout": 0.15
+}
