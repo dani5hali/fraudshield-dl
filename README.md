@@ -1,5 +1,6 @@
 # FraudShield-DL: Cost-Sensitive Payment Fraud Detection & 3-Tier Risk Engine
-Live Demo:https://fraudshield-dl.streamlit.app/
+**Live Demo:** https://fraudshield-dl.streamlit.app/ | **Training Notebook:** https://www.kaggle.com/code/dani5hali/fraudshield-dl-ieee-cis-benchmark
+
 An end-to-end payment fraud detection system and interactive Fraud Ops dashboard built on the real-world **IEEE-CIS Fraud Detection** dataset (590,540 transactions joined with 144,233 identity records; 3.50% fraud rate).
 
 Instead of optimizing a generic `0.50` threshold, FraudShield-DL combines **four PyTorch deep learning architectures** with a **LightGBM reference model** under a **leakage-free chronological split** and routes each transaction through an amount-aware **3-tier policy (`Auto-Approve`, `Step-Up OTP`, `Auto-Block`)** to minimize net expected USD loss.
